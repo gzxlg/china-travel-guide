@@ -1,0 +1,22 @@
+{
+  "app": {
+    "title": "중국 여행 가이드",
+    "subtitle": "외국인 관광객을 위한 종합 여행 가이드"
+  },
+  "nav": {
+    "home": "홈",
+    "guides": "실용 가이드",
+    "travel": "여행지",
+    "payment": "결제 방법",
+    "transport": "교통",
+    "login": "로그인",
+    "register": "회원가입",
+    "profile": "프로필",
+    "logout": "로그아웃"
+  },
+  "common": {
+    "loading": "로딩 중...",
+    "error": "오류",
+    "success": "성공"
+  }
+}

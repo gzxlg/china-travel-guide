@@ -1,0 +1,153 @@
+[
+  {
+    "title": {
+      "en": "Beijing Subway Guide",
+      "zh": "北京地铁指南",
+      "ja": "北京地下鉄ガイド",
+      "ko": "베이징 지하철 가이드"
+    },
+    "description": {
+      "en": "Complete guide to navigating Beijing's extensive subway system.",
+      "zh": "北京庞大地铁系统的完整导航指南。",
+      "ja": "北京の広範な地下鉄システムをナビゲートするための完全ガイド。",
+      "ko": "베이징의 광범위한 지하철 시스템을 안내하는 완벽한 가이드."
+    },
+    "type": "subway",
+    "city": "beijing",
+    "icon": "directions",
+    "content": {
+      "en": "Beijing has one of the world's largest subway networks with 27 lines covering the entire city. It's the fastest and most convenient way to travel around Beijing.",
+      "zh": "北京拥有世界上最大的地铁网络之一，27条线路覆盖整个城市。这是在北京出行的最快、最便捷的方式。",
+      "ja": "北京は世界最大級の地下鉄ネットワークを持ち、27路線が市全体をカバーしています。北京を移動する最も速く便利な方法です。",
+      "ko": "베이징은 세계에서 가장 큰 지하철 네트워크 중 하나를 보유하고 있으며, 27개 노선이 도시 전체를 커버합니다. 베이징을 여행하는 가장 빠르고 편리한 방법입니다."
+    },
+    "tips": {
+      "en": [
+        "Buy a transportation card for convenience",
+        "Avoid rush hours (7-9 AM, 5-7 PM)",
+        "Download the Beijing Subway app",
+        "Security checks required at stations"
+      ],
+      "zh": [
+        "购买交通卡更方便",
+        "避开高峰时段（上午7-9点，下午5-7点）",
+        "下载北京地铁应用",
+        "车站需要安检"
+      ]
+    },
+    "routes": {
+      "en": [
+        "Line 1: Pingguoyuan - Sihui East",
+        "Line 2: Circle line through city center",
+        "Line 10: Circle line through outer districts",
+        "Airport Express: To Beijing Capital Airport"
+      ],
+      "zh": [
+        "1号线：苹果园 - 四惠东",
+        "2号线：市中心环线",
+        "10号线：外区环线",
+        "机场快轨：至北京首都机场"
+      ]
+    },
+    "price": {
+      "min": 3,
+      "max": 10,
+      "currency": "CNY"
+    },
+    "operatingHours": {
+      "weekdays": "5:00 AM - 11:00 PM",
+      "weekends": "5:00 AM - 11:00 PM"
+    },
+    "order": 1
+  },
+  {
+    "title": {
+      "en": "Shanghai Metro Guide",
+      "zh": "上海地铁指南",
+      "ja": "上海地下鉄ガイド",
+      "ko": "상하이 지하철 가이드"
+    },
+    "description": {
+      "en": "Navigate Shanghai's modern and efficient metro system with ease.",
+      "zh": "轻松导航上海现代高效的地铁系统。",
+      "ja": "上海の近代的で効率的な地下鉄システムを簡単にナビゲート。",
+      "ko": "상하이의 현대적이고 효율적인 지하철 시스템을 쉽게 안내합니다."
+    },
+    "type": "subway",
+    "city": "shanghai",
+    "icon": "directions",
+    "content": {
+      "en": "Shanghai Metro is one of the busiest and most extensive metro systems in the world, with 19 lines connecting all major districts.",
+      "zh": "上海地铁是世界上最繁忙、最广泛的地铁系统之一，19条线路连接所有主要区域。",
+      "ja": "上海地下鉄は世界で最も忙しく、最も広範な地下鉄システムの一つで、19路線がすべての主要地区を接続しています。",
+      "ko": "상하이 지하철은 세계에서 가장 붐비고 광범위한 지하철 시스템 중 하나로, 19개 노선이 모든 주요 지역을 연결합니다."
+    },
+    "tips": {
+      "en": [
+        "Use Shanghai Public Transport Card",
+        "Mobile payment accepted",
+        "Connect to Maglev train at Longyang Road",
+        "English announcements on most lines"
+      ],
+      "zh": [
+        "使用上海公共交通卡",
+        "接受移动支付",
+        "在龙阳路换乘磁悬浮列车",
+        "大多数线路有英文广播"
+      ]
+    },
+    "price": {
+      "min": 3,
+      "max": 15,
+      "currency": "CNY"
+    },
+    "operatingHours": {
+      "weekdays": "5:30 AM - 11:00 PM",
+      "weekends": "5:30 AM - 11:00 PM"
+    },
+    "order": 2
+  },
+  {
+    "title": {
+      "en": "Using Taxis in China",
+      "zh": "在中国乘坐出租车",
+      "ja": "中国でのタシーの利用",
+      "ko": "중국에서 택시 이용하기"
+    },
+    "description": {
+      "en": "Everything you need to know about taking taxis in Chinese cities.",
+      "zh": "关于在中国城市乘坐出租车的一切须知。",
+      "ja": "中国の都市でタシーを利用するために知っておくべきことすべて。",
+      "ko": "중국 도시에서 택시를 이용하기 위해 알아야 할 모든 것."
+    },
+    "type": "taxi",
+    "city": "all",
+    "icon": "directions",
+    "content": {
+      "en": "Taxis are widely available in all Chinese cities. They are affordable and convenient, especially for short distances or when carrying luggage.",
+      "zh": "出租车在中国所有城市都广泛可用。它们价格实惠且方便，特别适合短距离或携带行李时。",
+      "ja": "タシーは中国のすべての都市で広く利用可能です。特に短距離や荷物を持っている場合、手頃で便利です。",
+      "ko": "택시는 모든 중국 도시에서 널리 이용 가능합니다. 특히 짧은 거리나 짐을 가지고 있을 때 저렴하고 편리합니다."
+    },
+    "tips": {
+      "en": [
+        "Use ride-hailing apps like Didi",
+        "Have destination written in Chinese",
+        "Ensure meter is running",
+        "Keep receipt for lost items"
+      ],
+      "zh": [
+        "使用滴滴等打车应用",
+        "用中文写下目的地",
+        "确保打表",
+        "保留收据以防遗失物品"
+      ]
+    },
+    "price": {
+      "min": 10,
+      "max": 100,
+      "currency": "CNY"
+    },
+    "order": 3
+  }
+]

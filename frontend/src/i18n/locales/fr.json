@@ -1,0 +1,22 @@
+{
+  "app": {
+    "title": "Guide de Voyage en Chine",
+    "subtitle": "Votre guide complet pour voyager en Chine"
+  },
+  "nav": {
+    "home": "Accueil",
+    "guides": "Guides Pratiques",
+    "travel": "Destinations",
+    "payment": "Paiement",
+    "transport": "Transport",
+    "login": "Connexion",
+    "register": "Inscription",
+    "profile": "Profil",
+    "logout": "Déconnexion"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "app": {
+    "title": "China Reiseleitfaden",
+    "subtitle": "Ihr umfassender Leitfaden für Reisen in China"
+  },
+  "nav": {
+    "home": "Startseite",
+    "guides": "Praktische Anleitungen",
+    "travel": "Reiseziele",
+    "payment": "Zahlung",
+    "transport": "Verkehr",
+    "login": "Anmelden",
+    "register": "Registrieren",
+    "profile": "Profil",
+    "logout": "Abmelden"
+  },
+  "common": {
+    "loading": "Laden...",
+    "error": "Fehler",
+    "success": "Erfolg"
+  }
+}

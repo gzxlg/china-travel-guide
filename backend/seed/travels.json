@@ -1,0 +1,152 @@
+[
+  {
+    "name": {
+      "en": "The Great Wall of China",
+      "zh": "长城",
+      "ja": "万里の長城",
+      "ko": "만리장성"
+    },
+    "description": {
+      "en": "One of the most iconic structures in human history, stretching over 13,000 miles across northern China.",
+      "zh": "人类历史上最具标志性的建筑之一，横跨中国北部超过13,000英里。",
+      "ja": "人類の歴史の中で最も象徴的な構造物の一つで、中国北部を13,000マイル以上にわたって延びています。",
+      "ko": "인류 역사상 가장 상징적인 구조물 중 하나로, 중국 북부를 따라 13,000마일 이상 뻗어 있습니다."
+    },
+    "city": "beijing",
+    "category": "attraction",
+    "images": [
+      {
+        "url": "https://example.com/great-wall.jpg",
+        "caption": "Great Wall"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 15000,
+    "price": 40,
+    "address": {
+      "en": "Badaling Great Wall, Yanqing District, Beijing",
+      "zh": "北京市延庆区八达岭长城"
+    },
+    "openingHours": {
+      "weekdays": "7:30 AM - 5:30 PM",
+      "weekends": "7:00 AM - 6:00 PM"
+    },
+    "tips": {
+      "en": [
+        "Visit early morning to avoid crowds",
+        "Wear comfortable shoes",
+        "Bring water and snacks",
+        "Take the cable car for easier access"
+      ],
+      "zh": [
+        "清晨参观避开人群",
+        "穿舒适的鞋子",
+        "带水和零食",
+        "乘坐缆车更轻松"
+      ]
+    },
+    "location": {
+      "coordinates": [116.5704, 40.4319]
+    }
+  },
+  {
+    "name": {
+      "en": "The Forbidden City",
+      "zh": "故宫",
+      "ja": "紫禁城",
+      "ko": "자금성"
+    },
+    "description": {
+      "en": "The largest ancient palatial structure in the world, serving as the imperial palace for 24 emperors.",
+      "zh": "世界上最大的古代宫殿建筑，曾作为24位皇帝的皇宫。",
+      "ja": "世界最大の古代宮殿建築で、24人の皇帝の皇宮として機能しました。",
+      "ko": "세계에서 가장 큰 고대 궁전 건축물로, 24명의 황제의 황궁으로 사용되었습니다."
+    },
+    "city": "beijing",
+    "category": "museum",
+    "images": [
+      {
+        "url": "https://example.com/forbidden-city.jpg",
+        "caption": "Forbidden City"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 20000,
+    "price": 60,
+    "address": {
+      "en": "4 Jingshan Front Street, Dongcheng District, Beijing",
+      "zh": "北京市东城区景山前街4号"
+    },
+    "openingHours": {
+      "weekdays": "8:30 AM - 5:00 PM",
+      "weekends": "8:30 AM - 5:00 PM"
+    },
+    "tips": {
+      "en": [
+        "Book tickets online in advance",
+        "Allow at least 3-4 hours for visit",
+        "Audio guides available in multiple languages",
+        "Visit the nearby Jingshan Park for panoramic views"
+      ],
+      "zh": [
+        "提前在线预订门票",
+        "至少预留3-4小时参观",
+        "提供多语言语音导览",
+        "参观附近的景山公园俯瞰全景"
+      ]
+    },
+    "location": {
+      "coordinates": [116.3970, 39.9178]
+    }
+  },
+  {
+    "name": {
+      "en": "The Bund",
+      "zh": "外滩",
+      "ja": "外灘",
+      "ko": "와이탄"
+    },
+    "description": {
+      "en": "A famous waterfront area in Shanghai featuring colonial-era buildings and stunning views of the modern skyline.",
+      "zh": "上海著名的滨江区域，拥有殖民时期建筑和现代天际线的壮丽景色。",
+      "ja": "植民地時代の建物と現代的なスカイラインの素晴らしい景色を特徴とする上海の有名なウォーターフロントエリア。",
+      "ko": "식민지 시대 건물과 현대적인 스카이라인의 멋진 전망을 특징으로 하는 상하이의 유명한 해안 지역."
+    },
+    "city": "shanghai",
+    "category": "attraction",
+    "images": [
+      {
+        "url": "https://example.com/the-bund.jpg",
+        "caption": "The Bund"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 18000,
+    "price": 0,
+    "address": {
+      "en": "Zhongshan East 1st Road, Huangpu District, Shanghai",
+      "zh": "上海市黄浦区中山东一路"
+    },
+    "openingHours": {
+      "weekdays": "24 hours",
+      "weekends": "24 hours"
+    },
+    "tips": {
+      "en": [
+        "Best visited at sunset or night",
+        "Free to walk along the promenade",
+        "Great photography spot",
+        "Visit nearby Nanjing Road for shopping"
+      ],
+      "zh": [
+        "日落或夜晚最佳",
+        "免费沿长廊散步",
+        "绝佳摄影地点",
+        "参观附近的南京路购物"
+      ]
+    },
+    "location": {
+      "coordinates": [121.4903, 31.2400]
+    }
+  }
+]

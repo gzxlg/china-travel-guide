@@ -1,0 +1,124 @@
+[
+  {
+    "title": {
+      "en": "How to Use WeChat Pay",
+      "zh": "如何使用微信支付",
+      "ja": "WeChat Payの使い方",
+      "ko": "위챗페이 사용 방법"
+    },
+    "content": {
+      "en": "Complete guide to setting up and using WeChat Pay, China's most popular mobile payment platform.",
+      "zh": "设置和使用微信支付的完整指南，中国最受欢迎的移动支付平台。",
+      "ja": "中国で最も人気のあるモバイル決済プラットフォーム、WeChat Payの設定と使用に関する完全ガイド。",
+      "ko": "중국에서 가장 인기 있는 모바일 결제 플랫폼인 위챗페이 설정 및 사용에 대한 완벽한 가이드."
+    },
+    "type": "wechat",
+    "icon": "payment",
+    "steps": {
+      "en": [
+        "Download WeChat app from App Store or Google Play",
+        "Create a WeChat account with your phone number",
+        "Go to 'Me' > 'Services' > 'Wallet'",
+        "Add your international credit/debit card",
+        "Verify your identity with passport",
+        "Start making payments by scanning QR codes"
+      ],
+      "zh": [
+        "从应用商店或Google Play下载微信应用",
+        "使用手机号码创建微信账号",
+        "进入'我' > '服务' > '钱包'",
+        "添加您的国际信用卡/借记卡",
+        "使用护照验证身份",
+        "扫描二维码开始支付"
+      ]
+    },
+    "tips": {
+      "en": [
+        "Most vendors accept WeChat Pay",
+        "You can pay for subway, bus, and taxi",
+        "Useful for online shopping and food delivery",
+        "Link your bank card for larger transactions"
+      ],
+      "zh": [
+        "大多数商家接受微信支付",
+        "可以支付地铁、公交和出租车",
+        "适用于网购和外卖",
+        "关联银行卡用于大额交易"
+      ]
+    },
+    "warnings": {
+      "en": [
+        "International cards may have transaction limits",
+        "Some features require Chinese bank account",
+        "Keep your app updated for security"
+      ],
+      "zh": [
+        "国际卡可能有交易限额",
+        "某些功能需要中国银行账户",
+        "保持应用更新以确保安全"
+      ]
+    },
+    "order": 1
+  },
+  {
+    "title": {
+      "en": "How to Use Alipay",
+      "zh": "如何使用支付宝",
+      "ja": "Alipayの使い方",
+      "ko": "알리페이 사용 방법"
+    },
+    "content": {
+      "en": "Step-by-step guide to setting up Alipay, another widely-used mobile payment platform in China.",
+      "zh": "设置支付宝的分步指南，另一个在中国广泛使用的移动支付平台。",
+      "ja": "中国で広く使用されているもう一つのモバイル決済プラットフォーム、Alipayの設定に関するステップバイステップガイド。",
+      "ko": "중국에서 널리 사용되는 또 다른 모바일 결제 플랫폼인 알리페이 설정에 대한 단계별 가이드."
+    },
+    "type": "alipay",
+    "icon": "payment",
+    "steps": {
+      "en": [
+        "Download Alipay app from App Store or Google Play",
+        "Register with your phone number",
+        "Select 'International User' option",
+        "Add your international credit card",
+        "Complete identity verification",
+        "Start scanning QR codes to pay"
+      ],
+      "zh": [
+        "从应用商店或Google Play下载支付宝应用",
+        "使用手机号码注册",
+        "选择'国际用户'选项",
+        "添加您的国际信用卡",
+        "完成身份验证",
+        "开始扫描二维码支付"
+      ]
+    },
+    "tips": {
+      "en": [
+        "Accepted at most shops and restaurants",
+        "Can be used for transportation",
+        "Tour Pass feature for short-term visitors",
+        "Better exchange rates than cash"
+      ],
+      "zh": [
+        "大多数商店和餐厅接受",
+        "可用于交通",
+        "短期游客的Tour Pass功能",
+        "汇率比现金更优惠"
+      ]
+    },
+    "warnings": {
+      "en": [
+        "Verify your identity before large transactions",
+        "Keep your account secure",
+        "Check for international transaction fees"
+      ],
+      "zh": [
+        "大额交易前验证身份",
+        "保持账户安全",
+        "检查国际交易费用"
+      ]
+    },
+    "order": 2
+  }
+]

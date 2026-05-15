@@ -1,0 +1,149 @@
+{
+  "app": {
+    "title": "中国旅游指南",
+    "subtitle": "专为外国游客打造的全面旅游指南"
+  },
+  "nav": {
+    "home": "首页",
+    "guides": "实用指南",
+    "travel": "旅游攻略",
+    "payment": "支付帮助",
+    "transport": "交通导航",
+    "login": "登录",
+    "register": "注册",
+    "profile": "个人中心",
+    "logout": "退出登录"
+  },
+  "home": {
+    "welcome": "欢迎来到中国",
+    "description": "使用我们为外国游客设计的全面旅游指南，探索中国的美丽",
+    "features": {
+      "title": "我们提供的服务",
+      "guides": {
+        "title": "实用指南",
+        "desc": "关于中国习俗、语言基础和日常生活技巧的基本信息"
+      },
+      "travel": {
+        "title": "旅游目的地",
+        "desc": "探索热门景点，规划行程，预订门票"
+      },
+      "payment": {
+        "title": "支付帮助",
+        "desc": "学习如何使用微信支付、支付宝以及在中国处理银行业务"
+      },
+      "transport": {
+        "title": "交通导航",
+        "desc": "使用我们的地铁、公交、出租车等指南畅游中国"
+      }
+    },
+    "cta": "开始探索"
+  },
+  "guides": {
+    "title": "实用指南",
+    "subtitle": "关于在中国生活和旅行的一切须知",
+    "categories": {
+      "all": "全部",
+      "language": "语言",
+      "culture": "文化",
+      "food": "美食",
+      "etiquette": "礼仪",
+      "daily-life": "日常生活",
+      "emergency": "紧急情况"
+    },
+    "readMore": "阅读更多"
+  },
+  "travel": {
+    "title": "旅游目的地",
+    "subtitle": "发现中国各地的精彩景点",
+    "cities": {
+      "all": "全部城市",
+      "beijing": "北京",
+      "shanghai": "上海",
+      "guangzhou": "广州",
+      "shenzhen": "深圳",
+      "chengdu": "成都",
+      "hangzhou": "杭州",
+      "xian": "西安",
+      "nanjing": "南京",
+      "wuhan": "武汉"
+    },
+    "rating": "评分",
+    "price": "价格",
+    "reviews": "条评价",
+    "viewDetails": "查看详情"
+  },
+  "payment": {
+    "title": "支付指南",
+    "subtitle": "学习如何在中国处理支付",
+    "types": {
+      "wechat": "微信支付",
+      "alipay": "支付宝",
+      "bank": "银行服务",
+      "cash": "现金",
+      "card": "信用卡/借记卡"
+    },
+    "steps": "步骤",
+    "tips": "小贴士",
+    "warnings": "重要提示"
+  },
+  "transport": {
+    "title": "交通指南",
+    "subtitle": "像当地人一样在中国出行",
+    "types": {
+      "subway": "地铁",
+      "bus": "公交",
+      "taxi": "出租车",
+      "train": "火车",
+      "plane": "飞机",
+      "bike": "共享单车"
+    },
+    "operatingHours": "运营时间",
+    "price": "价格范围"
+  },
+  "auth": {
+    "login": {
+      "title": "登录",
+      "email": "邮箱",
+      "password": "密码",
+      "submit": "登录",
+      "noAccount": "还没有账号？",
+      "register": "注册"
+    },
+    "register": {
+      "title": "注册",
+      "name": "姓名",
+      "email": "邮箱",
+      "password": "密码",
+      "confirmPassword": "确认密码",
+      "submit": "注册",
+      "hasAccount": "已有账号？",
+      "login": "登录"
+    }
+  },
+  "profile": {
+    "title": "个人中心",
+    "favorites": "我的收藏",
+    "settings": "设置",
+    "language": "语言"
+  },
+  "common": {
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功",
+    "cancel": "取消",
+    "confirm": "确认",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "search": "搜索",
+    "noResults": "未找到结果",
+    "back": "返回"
+  },
+  "footer": {
+    "copyright": "© 2024 中国旅游指南 版权所有",
+    "about": "关于我们",
+    "contact": "联系我们",
+    "privacy": "隐私政策",
+    "terms": "服务条款"
+  }
+}

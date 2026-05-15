@@ -1,0 +1,149 @@
+{
+  "app": {
+    "title": "China Travel Guide",
+    "subtitle": "Your comprehensive guide to traveling in China"
+  },
+  "nav": {
+    "home": "Home",
+    "guides": "Practical Guides",
+    "travel": "Travel Destinations",
+    "payment": "Payment Help",
+    "transport": "Transportation",
+    "login": "Login",
+    "register": "Register",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "home": {
+    "welcome": "Welcome to China",
+    "description": "Discover the beauty of China with our comprehensive travel guide designed for foreign tourists",
+    "features": {
+      "title": "What We Offer",
+      "guides": {
+        "title": "Practical Guides",
+        "desc": "Essential information about Chinese customs, language basics, and daily life tips"
+      },
+      "travel": {
+        "title": "Travel Destinations",
+        "desc": "Explore popular attractions, plan your itinerary, and book tickets"
+      },
+      "payment": {
+        "title": "Payment Help",
+        "desc": "Learn how to use WeChat Pay, Alipay, and handle banking in China"
+      },
+      "transport": {
+        "title": "Transportation",
+        "desc": "Navigate China with our guides on subways, buses, taxis, and more"
+      }
+    },
+    "cta": "Get Started"
+  },
+  "guides": {
+    "title": "Practical Guides",
+    "subtitle": "Everything you need to know about living and traveling in China",
+    "categories": {
+      "all": "All",
+      "language": "Language",
+      "culture": "Culture",
+      "food": "Food",
+      "etiquette": "Etiquette",
+      "daily-life": "Daily Life",
+      "emergency": "Emergency"
+    },
+    "readMore": "Read More"
+  },
+  "travel": {
+    "title": "Travel Destinations",
+    "subtitle": "Discover amazing places across China",
+    "cities": {
+      "all": "All Cities",
+      "beijing": "Beijing",
+      "shanghai": "Shanghai",
+      "guangzhou": "Guangzhou",
+      "shenzhen": "Shenzhen",
+      "chengdu": "Chengdu",
+      "hangzhou": "Hangzhou",
+      "xian": "Xi'an",
+      "nanjing": "Nanjing",
+      "wuhan": "Wuhan"
+    },
+    "rating": "Rating",
+    "price": "Price",
+    "reviews": "reviews",
+    "viewDetails": "View Details"
+  },
+  "payment": {
+    "title": "Payment Guide",
+    "subtitle": "Learn how to handle payments in China",
+    "types": {
+      "wechat": "WeChat Pay",
+      "alipay": "Alipay",
+      "bank": "Banking",
+      "cash": "Cash",
+      "card": "Credit/Debit Cards"
+    },
+    "steps": "Steps",
+    "tips": "Tips",
+    "warnings": "Important Notes"
+  },
+  "transport": {
+    "title": "Transportation Guide",
+    "subtitle": "Navigate China like a local",
+    "types": {
+      "subway": "Subway",
+      "bus": "Bus",
+      "taxi": "Taxi",
+      "train": "Train",
+      "plane": "Flight",
+      "bike": "Bike Sharing"
+    },
+    "operatingHours": "Operating Hours",
+    "price": "Price Range"
+  },
+  "auth": {
+    "login": {
+      "title": "Login",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Login",
+      "noAccount": "Don't have an account?",
+      "register": "Register"
+    },
+    "register": {
+      "title": "Register",
+      "name": "Name",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "submit": "Register",
+      "hasAccount": "Already have an account?",
+      "login": "Login"
+    }
+  },
+  "profile": {
+    "title": "My Profile",
+    "favorites": "My Favorites",
+    "settings": "Settings",
+    "language": "Language"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "noResults": "No results found",
+    "back": "Back"
+  },
+  "footer": {
+    "copyright": "© 2024 China Travel Guide. All rights reserved.",
+    "about": "About Us",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}

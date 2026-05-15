@@ -1,0 +1,95 @@
+[
+  {
+    "title": {
+      "en": "Basic Chinese Phrases",
+      "zh": "基础中文短语",
+      "ja": "基本的な中国語フレーズ",
+      "ko": "기본 중국어 구문"
+    },
+    "content": {
+      "en": "Learn essential Chinese phrases for daily communication. These phrases will help you navigate through China with confidence.",
+      "zh": "学习日常交流的基本中文短语。这些短语将帮助您自信地在中国旅行。",
+      "ja": "日常的なコミュニケーションのための基本的な中国語フレーズを学びましょう。",
+      "ko": "일상적인 의사소통을 위한 기본 중국어 구문을 배우세요."
+    },
+    "category": "language",
+    "icon": "language",
+    "tips": {
+      "en": [
+        "Start with greetings like 'Nǐ hǎo' (Hello)",
+        "Learn numbers for shopping and bargaining",
+        "Practice pronunciation with locals",
+        "Use translation apps as backup"
+      ],
+      "zh": [
+        "从问候语开始，如'你好'",
+        "学习数字用于购物和讨价还价",
+        "与当地人练习发音",
+        "使用翻译应用作为备用"
+      ]
+    },
+    "order": 1
+  },
+  {
+    "title": {
+      "en": "Chinese Dining Etiquette",
+      "zh": "中国用餐礼仪",
+      "ja": "中国の食事マナー",
+      "ko": "중국 식사 예절"
+    },
+    "content": {
+      "en": "Understanding Chinese dining customs will enhance your culinary experience and show respect for local culture.",
+      "zh": "了解中国用餐习俗将提升您的美食体验，并表达对当地文化的尊重。",
+      "ja": "中国の食事習慣を理解することで、食の体験が向上し、地元の文化への敬意を示すことができます。",
+      "ko": "중국 식사 관습을 이해하면 미식 경험이 향상되고 현지 문화에 대한 존경심을 보여줄 수 있습니다."
+    },
+    "category": "etiquette",
+    "icon": "etiquette",
+    "tips": {
+      "en": [
+        "Wait for the host to start eating",
+        "Don't stick chopsticks vertically in rice",
+        "Share dishes family-style",
+        "It's polite to leave a little food on your plate"
+      ],
+      "zh": [
+        "等待主人开始用餐",
+        "不要将筷子垂直插在米饭中",
+        "家庭式分享菜肴",
+        "盘子里留一点食物是礼貌的"
+      ]
+    },
+    "order": 2
+  },
+  {
+    "title": {
+      "en": "Emergency Numbers in China",
+      "zh": "中国紧急电话",
+      "ja": "中国の緊急電話番号",
+      "ko": "중국 비상 전화번호"
+    },
+    "content": {
+      "en": "Important emergency contact numbers you should know when traveling in China.",
+      "zh": "在中国旅行时应该知道的重要紧急联系电话。",
+      "ja": "中国を旅行する際に知っておくべき重要な緊急連絡先番号。",
+      "ko": "중국 여행 시 알아야 할 중요한 비상 연락처 번호."
+    },
+    "category": "emergency",
+    "icon": "emergency",
+    "tips": {
+      "en": [
+        "Police: 110",
+        "Fire: 119",
+        "Ambulance: 120",
+        "Tourist Hotline: 12301"
+      ],
+      "zh": [
+        "报警电话：110",
+        "火警电话：119",
+        "急救电话：120",
+        "旅游热线：12301"
+      ]
+    },
+    "order": 3
+  }
+]
